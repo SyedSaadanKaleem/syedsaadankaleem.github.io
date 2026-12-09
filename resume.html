@@ -393,11 +393,15 @@
 			padding: 2.5mm;
 		}
 
-		.photo-card--wide {
+		.award-row {
 			display: grid;
 			grid-template-columns: 95mm 1fr;
 			gap: 6mm;
-			align-items: end;
+			align-items: start;
+		}
+
+		.award-row .pair {
+			grid-template-columns: 1fr;
 		}
 
 		.photo-card img {
@@ -958,20 +962,42 @@
 
 		<div class="head-mini">
 			<div class="nm"><span class="accent">Saadan</span> Kaleem</div>
-			<div class="pg">Award · How I Build · Credentials</div>
+			<div class="pg">Award · Credentials · How I Build</div>
 		</div>
 
-		<section>
-			<h2>Award</h2>
-			<figure class="photo-card photo-card--wide">
-				<img src="images/resume/award.jpg"
-					alt="Receiving the Future Play Investor Summit award for Pixel Dreams Studio" />
-				<figcaption>
-					<b>Future Play Investor Summit ’26</b>
-					Award · CEGA — recognized for Pixel Dreams Studio
-				</figcaption>
-			</figure>
-		</section>
+		<div class="award-row">
+			<section>
+				<h2>Award</h2>
+				<figure class="photo-card">
+					<img src="images/resume/award.jpg"
+						alt="Receiving the Future Play Investor Summit award for Pixel Dreams Studio" />
+					<figcaption>
+						<b>Future Play Investor Summit ’26</b>
+						Award · CEGA — recognized for Pixel Dreams Studio
+					</figcaption>
+				</figure>
+			</section>
+
+			<section>
+				<h2>Certifications</h2>
+				<div class="pair">
+					<div class="card">
+						<h4>Unity Essentials Pathway</h4>
+						<span class="meta">Unity · Credential</span>
+						<p>Real-time production in the Unity Editor — 3D scene navigation, Scenes, GameObjects, and Prefabs
+							through to a published project.</p>
+						<a href="https://www.credly.com/go/y61Zpr3x">Verify on Credly →</a>
+					</div>
+					<div class="card">
+						<h4>Unity Junior Programmer</h4>
+						<span class="meta">Unity · Credential</span>
+						<p>Verified skill writing C# scripts inside the Unity Editor and building interactive experiences
+							with Unity's tools.</p>
+						<a href="https://www.credly.com/go/T2ZadnH1">Verify on Credly →</a>
+					</div>
+				</div>
+			</section>
+		</div>
 
 		<section>
 			<h2>How I Build</h2>
@@ -1009,25 +1035,6 @@
 			</div>
 		</section>
 
-		<section>
-			<h2>Certifications</h2>
-			<div class="pair">
-				<div class="card">
-					<h4>Unity Essentials Pathway</h4>
-					<span class="meta">Unity · Credential</span>
-					<p>Real-time production in the Unity Editor — 3D scene navigation, Scenes, GameObjects, and Prefabs
-						through to a published project.</p>
-					<a href="https://www.credly.com/go/y61Zpr3x">Verify on Credly →</a>
-				</div>
-				<div class="card">
-					<h4>Unity Junior Programmer</h4>
-					<span class="meta">Unity · Credential</span>
-					<p>Verified skill writing C# scripts inside the Unity Editor and building interactive experiences
-						with Unity's tools.</p>
-					<a href="https://www.credly.com/go/T2ZadnH1">Verify on Credly →</a>
-				</div>
-			</div>
-		</section>
 
 
 		<div class="sheet-foot">
