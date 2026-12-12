@@ -156,9 +156,21 @@
 			margin-bottom: 0;
 		}
 
-		/* Page 2 has room to spare: more air between its sections. */
+		/* Page 2 has room to spare: its sections spread to fill the page. The
+		   free height is shared equally between the gaps after each section but
+		   the last, which ends a clear 10mm above the running foot. */
+		.sheet--airy {
+			display: flex;
+			flex-direction: column;
+			padding-bottom: 24mm;
+		}
+
 		.sheet--airy > section {
-			margin-bottom: 12mm;
+			margin-bottom: auto;
+		}
+
+		.sheet--airy > section:last-of-type {
+			margin-bottom: 0;
 		}
 
 		h2 {
