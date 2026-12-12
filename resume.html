@@ -159,10 +159,88 @@
 		/* Page 2 has room to spare: its sections spread to fill the page. The
 		   free height is shared equally between the gaps after each section but
 		   the last, which ends a clear 10mm above the running foot. */
-		.sheet--airy {
+		/* Every page fills its sheet: content runs down to just above the running
+		   foot, and the spare height is shared out inside the page rather than
+		   left as one empty band at the bottom. */
+		.sheet {
 			display: flex;
 			flex-direction: column;
-			padding-bottom: 24mm;
+			padding-bottom: 22mm;
+		}
+
+		.sheet > section:last-of-type {
+			margin-bottom: 0;
+		}
+
+		/* Page 1: the stat strip floats midway between the intro and the award. */
+		.lead-block {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+		}
+
+		.lead-block .stat-strip {
+			margin-block: auto;
+		}
+
+		.award-row > section {
+			margin-bottom: 0;
+		}
+
+		/* Page 2: the chips grow a step, so the sections carry more of the page. */
+		.sheet--airy .chip {
+			font-size: 9.6pt;
+			padding: 2.3mm 3.6mm;
+		}
+
+		.sheet--airy .chips {
+			gap: 3mm;
+		}
+
+		/* Pages 3 and 4 hold one section each: it takes the page's height. */
+		.sheet > section:only-of-type {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+		}
+
+		/* Page 3: the jobs spread evenly down the timeline. */
+		.job + .job {
+			margin-top: auto;
+		}
+
+		/* Page 4: the two rows of work cards stretch, with each role line held
+		   at its card's foot so the pairs stay level. */
+		.work-grid {
+			flex: 1;
+		}
+
+		.work {
+			display: flex !important;
+			flex-direction: column;
+		}
+
+		.work-body {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+		}
+
+		.work-body > p:not(.work-role) {
+			flex-grow: 1;
+		}
+
+		/* Page 5: the shipped titles take the spare height, spaced evenly
+		   around their two rows. */
+		.sheet > section:has(.mini-grid) {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+		}
+
+		.mini-grid {
+			flex: 1;
+			align-content: space-evenly;
 		}
 
 		.sheet--airy > section {
