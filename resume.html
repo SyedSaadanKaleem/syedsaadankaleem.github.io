@@ -230,6 +230,12 @@
 			flex-grow: 1;
 		}
 
+		/* Every cover is 3:1, the website banners' own shape, so mixed rows of
+		   banners and game art stay level. */
+		.work-grid .work-cover {
+			aspect-ratio: 3 / 1;
+		}
+
 		/* Page 5: the shipped titles take the spare height, spaced evenly
 		   around their two rows. */
 		.sheet > section:has(.mini-grid) {
@@ -974,7 +980,7 @@
 		<div class="sheet-foot">
 			<span>Syed Saadan Kaleem · Resume</span>
 			<a href="https://syedsaadankaleem.github.io">syedsaadankaleem.github.io</a>
-			<span>Page 1 / 5</span>
+			<span>Page 1 / 6</span>
 		</div>
 	</div>
 
@@ -1069,7 +1075,7 @@
 		<div class="sheet-foot">
 			<span>Syed Saadan Kaleem · Resume</span>
 			<a href="https://syedsaadankaleem.github.io">syedsaadankaleem.github.io</a>
-			<span>Page 2 / 5</span>
+			<span>Page 2 / 6</span>
 		</div>
 	</div>
 
@@ -1153,7 +1159,7 @@
 		<div class="sheet-foot">
 			<span>Syed Saadan Kaleem · Resume</span>
 			<a href="https://syedsaadankaleem.github.io">syedsaadankaleem.github.io</a>
-			<span>Page 3 / 5</span>
+			<span>Page 3 / 6</span>
 		</div>
 	</div>
 
@@ -1167,27 +1173,8 @@
 
 		<section>
 			<h2>Selected Work</h2>
-			<p class="section-note">Featured titles: Pixel Dreams Studio &amp; client projects</p>
+			<p class="section-note">Worldscar &amp; live websites</p>
 			<div class="work-grid">
-
-				<a class="work" href="https://play.google.com/store/apps/details?id=com.PixelDreams.Studio.ChessRunPlayTest" target="_blank" rel="noopener">
-					<div class="work-cover">
-						<img src="images/resume/chessrun.jpg" alt="Chess Run" />
-					</div>
-					<div class="work-body">
-						<div class="work-title">
-							<h4>Chess Run</h4>
-							<span class="work-status">Live · Google Play</span>
-						</div>
-						<span class="meta">Pixel Dreams Studio · Unity · Roguelike Endless Runner</span>
-						<p>Arcade survival on an endless chessboard where every enemy piece threatens tiles exactly as it
-							would in real chess. Slash pieces in a single stroke, chain combos, and transform into a Queen,
-							Rook, Knight, or Bishop.</p>
-						<p class="work-role"><b>My Role</b>Senior Developer: gameplay systems and the Google Play
-							release build.</p>
-					</div>
-				</a>
-
 				<article class="work">
 					<div class="work-cover">
 						<img src="images/resume/worldscar.jpg" alt="Worldscar" />
@@ -1197,14 +1184,108 @@
 							<h4>Worldscar</h4>
 							<span class="work-status">In Development</span>
 						</div>
-						<span class="meta">Pixel Dreams Studio · Unreal Engine 5 · PC &amp; Console</span>
+						<span class="meta">Unreal Engine 5 · PC &amp; Console</span>
 						<p>First person horror escape room set in an abandoned biolab that rewrites itself as you move.
 							Find the keycards, unlock the doors, and get out before the layout closes around you.</p>
 						<p class="work-role"><b>My Role</b>Founder: from GDD planning to a functioning demo, all crafted
 							solo.</p>
 					</div>
 				</article>
+				<a class="work" href="https://taste-of-pk.vercel.app/" target="_blank" rel="noopener">
+					<div class="work-cover">
+						<img src="images/TasteOfPakistan/Banner.jpg" alt="Taste of Pakistan" />
+					</div>
+					<div class="work-body">
+						<div class="work-title">
+							<h4>Taste of Pakistan</h4>
+							<span class="work-status">Live Demo</span>
+						</div>
+						<span class="meta">Website · Restaurant</span>
+						<p>A 109 dish menu, a live open or closed clock, an Urdu switch and a cart for collection or delivery.</p>
+						<p class="work-role"><b>My Role</b>Designer &amp; Developer: concept, design and build, end to end.</p>
+					</div>
+				</a>
+				<a class="work" href="https://vertiqo-lift-demo.vercel.app/" target="_blank" rel="noopener">
+					<div class="work-cover">
+						<img src="images/Vertiqo/Banner.jpg" alt="Vertiqo" />
+					</div>
+					<div class="work-body">
+						<div class="work-title">
+							<h4>Vertiqo</h4>
+							<span class="work-status">Live Demo</span>
+						</div>
+						<span class="meta">Website · Elevator Company</span>
+						<p>A lift company's site you ride: scroll to call the lift, then go floor by floor through install, modernise and maintain.</p>
+						<p class="work-role"><b>My Role</b>Designer &amp; Developer: concept, design and build, end to end.</p>
+					</div>
+				</a>
+				<a class="work" href="https://ridgeline-construction-demo.vercel.app/" target="_blank" rel="noopener">
+					<div class="work-cover">
+						<img src="images/Ridgeline/Banner.jpg" alt="Ridgeline" />
+					</div>
+					<div class="work-body">
+						<div class="work-title">
+							<h4>Ridgeline</h4>
+							<span class="work-status">Live Demo</span>
+						</div>
+						<span class="meta">Website · Construction Story</span>
+						<p>Scroll to build: a twelve storey residence rises on an untouched hill, phase by phase, from the first survey peg to handover night.</p>
+						<p class="work-role"><b>My Role</b>Designer &amp; Developer: concept, design and build, end to end.</p>
+					</div>
+				</a>
+			</div>
+		</section>
 
+		<div class="sheet-foot">
+			<span>Syed Saadan Kaleem · Resume</span>
+			<a href="https://syedsaadankaleem.github.io">syedsaadankaleem.github.io</a>
+			<span>Page 4 / 6</span>
+		</div>
+	</div>
+
+	<!-- ============================ PAGE 5 ============================ -->
+	<div class="sheet">
+
+		<div class="head-mini">
+			<div class="nm"><span class="accent">Saadan</span> Kaleem</div>
+			<div class="pg">Selected Work</div>
+		</div>
+
+		<section>
+			<h2>Selected Work</h2>
+			<p class="section-note">Games &amp; XR: Pixel Dreams Studio &amp; client projects</p>
+			<div class="work-grid">
+				<a class="work" href="https://play.google.com/store/apps/details?id=com.PixelDreams.Studio.Beatdrome" target="_blank" rel="noopener">
+					<div class="work-cover">
+						<img src="images/Beatdrome/Beatdrome-Banner.jpg" alt="Beatdrome" />
+					</div>
+					<div class="work-body">
+						<div class="work-title">
+							<h4>Beatdrome</h4>
+							<span class="work-status">Live · Google Play</span>
+						</div>
+						<span class="meta">Unity · Rhythm Runner</span>
+						<p>Race a cube down a neon highway where every gem plays the melody and every obstacle lands on the beat. The music is the level.</p>
+						<p class="work-role"><b>My Role</b>Marketing Lead: store listing, trailers, the Google Play launch and paid campaigns.</p>
+					</div>
+				</a>
+				<a class="work" href="https://play.google.com/store/apps/details?id=com.PixelDreams.Studio.ChessRunPlayTest" target="_blank" rel="noopener">
+					<div class="work-cover">
+						<img src="images/resume/chessrun.jpg" alt="Chess Run" />
+					</div>
+					<div class="work-body">
+						<div class="work-title">
+							<h4>Chess Run</h4>
+							<span class="work-status">Live · Google Play</span>
+						</div>
+						<span class="meta">Unity · Roguelike Endless Runner</span>
+						<p>Arcade survival on an endless chessboard where every enemy piece threatens tiles exactly as it
+							would in real chess. Slash pieces in a single stroke, chain combos, and transform into a Queen,
+							Rook, Knight, or Bishop.</p>
+						<p class="work-role"><b>My Role</b>Senior Developer: gameplay systems and the Google Play
+							release build.</p>
+					</div>
+				</a>
 				<article class="work">
 					<div class="work-cover">
 						<img src="images/resume/oneiros.jpg" alt="Oneiros" />
@@ -1221,7 +1302,6 @@
 							systems.</p>
 					</div>
 				</article>
-
 				<a class="work" href="https://store.steampowered.com/app/3630900/Snatch/" target="_blank" rel="noopener">
 					<div class="work-cover">
 						<img src="images/resume/snatch.jpg" alt="Snatch" />
@@ -1238,18 +1318,17 @@
 							to the Steam build.</p>
 					</div>
 				</a>
-
 			</div>
 		</section>
 
 		<div class="sheet-foot">
 			<span>Syed Saadan Kaleem · Resume</span>
 			<a href="https://syedsaadankaleem.github.io">syedsaadankaleem.github.io</a>
-			<span>Page 4 / 5</span>
+			<span>Page 5 / 6</span>
 		</div>
 	</div>
 
-	<!-- ============================ PAGE 5 ============================ -->
+	<!-- ============================ PAGE 6 ============================ -->
 	<div class="sheet">
 
 		<div class="head-mini">
@@ -1340,7 +1419,7 @@
 		<div class="sheet-foot">
 			<span>Syed Saadan Kaleem · Resume</span>
 			<a href="mailto:SyedSaadanKaleem@gmail.com">SyedSaadanKaleem@gmail.com</a>
-			<span>Page 5 / 5</span>
+			<span>Page 6 / 6</span>
 		</div>
 	</div>
 
