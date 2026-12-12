@@ -8898,6 +8898,13 @@ margin-top: -2em;}
   z-index: 3;
 }
 
+/* The flood is half strength behind the logo band (everything above the foot,
+   --bh), so a red logo still reads on it, and full strength over the foot,
+   which keeps the description hidden. */
+#Certification .venture-card:has(.venture-link)::after {
+  background: linear-gradient(to bottom, rgba(238, 43, 43, 0.5) calc(100% - var(--bh, 0px)), #ee2b2b 0);
+}
+
 /* And the word crosses to the card's middle as the red fills it: the word
    moves, not the corner, so the pointer never loses the button under it.
    From the corner's centre (--cw - --bw/2) to the card's (--cw/2). */
